@@ -1,0 +1,13 @@
+Return-Path: <notificacoes@fornecedor-confiavel.com.br>
+Received: from mail.fornecedor-confiavel.com.br (192.0.2.25) by mx.empresa-exemplo.com.br; Tue, 02 Dec 2026 09:00:00 -0300
+Authentication-Results: mx.empresa-exemplo.com.br; spf=pass smtp.mailfrom=fornecedor-confiavel.com.br; dkim=pass header.d=fornecedor-confiavel.com.br; dmarc=pass
+From: "Portal Fornecedor" <notificacoes@fornecedor-confiavel.com.br>
+To: "Equipe Compras" <compras@empresa-exemplo.com.br>
+Subject: Confirmacao de pedido #4821
+Date: Tue, 02 Dec 2026 08:59:50 -0300
+Message-ID: <legit-4821@fornecedor-confiavel.com.br>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Ola,
+O pedido #4821 foi confirmado. Acompanhe em https://portal.fornecedor-confiavel.com.br/pedidos/4821.

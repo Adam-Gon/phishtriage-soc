@@ -1,0 +1,18 @@
+# Ambiente Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Segredos e cache local
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Saidas geradas localmente
+output/
+reports/
+.pytest_cache/

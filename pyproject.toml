@@ -1,0 +1,12 @@
+[project]
+name = "phishtriage-soc"
+version = "0.1.0"
+description = "Ferramenta CLI para triagem automatizada de phishing (.eml) em SOC N1."
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
