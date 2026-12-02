@@ -4,7 +4,7 @@
 
 ---
 
-## Quer ver o resultado sem instalar nada? (Leitura de 30 segundos)
+## Quer ver o resultado sem instalar nada?
 
 Se você é de RH, recrutamento ou gestão e quer ver na prática o que a ferramenta entrega, basta abrir o relatório real gerado por ela no link abaixo:
 
